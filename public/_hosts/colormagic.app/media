@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, follow" />
+    <title>ColorMagic for Social Media | Aesthetic Palette Generator</title>
+    <meta
+      name="description"
+      content="Elevate your social media presence with stunning, cohesive color palettes for Instagram, TikTok, and YouTube. Generate brand colors instantly with ColorMagic."
+    />
+    <meta
+      property="og:title"
+      content="ColorMagic for Social Media | Aesthetic Palette Generator"
+    />
+    <meta
+      property="og:description"
+      content="Elevate your social media presence with stunning, cohesive color palettes for Instagram, TikTok, and YouTube."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="ColorMagic for Social Media | Aesthetic Palette Generator"
+    />
+    <meta
+      name="twitter:description"
+      content="Elevate your social media presence with stunning, cohesive color palettes for Instagram, TikTok, and YouTube."
+    />
+    <script>
+      window.googlefc = window.googlefc || {}
+      window.googlefc.controlledMessagingFunction = function (m) {
+        var t = window.googlefc.MessageTypeEnum
+        if (t && t.OFFERWALL !== undefined) m.proceed(false, [t.OFFERWALL])
+        else m.proceed(true)
+      }
+    </script>
+    <script
+      defer
+      data-domain="colormagic.app"
+      src="/_hosts/stats.senty.com.au/js/script.file-downloads.outbound-links.pageview-props.tagged-events.js"
+    ></script>
+    <script>
+      window.plausible =
+        window.plausible ||
+        function () {
+          ;(window.plausible.q = window.plausible.q || []).push(arguments)
+        }
+    </script>
+    <script>
+      window.context = {
+        sourceUrl: window.location.href,
+        canonicalUrl: window.location.href,
+      }
+
+      window.__bannerContextReady = false
+      window.__bannerContextCallbacks = []
+      window.__resolveBannerContext = function () {
+        if (window.__bannerContextReady) return
+
+        window.__bannerContextReady = true
+
+        var callbacks = window.__bannerContextCallbacks.splice(0)
+        callbacks.forEach(function (callback) {
+          callback()
+        })
+      }
+
+      window.__runAfterBannerContext = function (callback) {
+        if (window.__bannerContextReady) {
+          callback()
+          return
+        }
+
+        window.__bannerContextCallbacks.push(callback)
+      }
+
+      window.addEventListener('message', function (event) {
+        if (event.data && event.data.type === 'INIT_BANNER_CONTEXT') {
+          window.context = Object.assign({}, window.context, event.data.context)
+          window.__resolveBannerContext()
+        }
+      })
+
+      window.setTimeout(window.__resolveBannerContext, 4000)
+    </script>
+    <style>
+      :root {
+        color-scheme: light;
+        font-family:
+          Inter,
+          ui-sans-serif,
+          system-ui,
+          -apple-system,
+          BlinkMacSystemFont,
+          "Segoe UI",
+          sans-serif;
+      }
+
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        background: #fff;
+        color: #111827;
+      }
+
+      body {
+        min-width: 300px;
+      }
+
+      .cm-media {
+        width: 300px;
+        max-width: 300px;
+        min-width: 300px;
+        overflow-x: hidden;
+        padding-bottom: 64px;
+        background: #fff;
+      }
+
+      .cm-media__player {
+        width: 300px;
+        min-height: 168px;
+        max-height: 168px;
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+        background: #000;
+      }
+
+      .cm-media__player-anchor {
+        width: 100%;
+        max-width: 300px;
+        min-height: 168px;
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+      }
+
+      .cm-media__player iframe,
+      .cm-media__player object,
+      .cm-media__player embed,
+      .cm-media__player video {
+        max-width: 300px;
+      }
+
+      .cm-media__senty {
+        width: 100%;
+        margin: 32px 0 0;
+        padding: 0;
+        overflow: hidden;
+        background: #000;
+      }
+
+      /* Player box experiment (CM-1905), off by default: the player sets
+         data-box="tall" on #senty-player only for a phone visitor in the test
+         arm of their country. No attribute, no change. */
+      @media (max-width: 480px) {
+        #senty-player[data-box='tall'] {
+          min-height: 250px;
+        }
+      }
+
+      .cm-media__content {
+        max-width: 768px;
+        margin: 48px auto 0;
+        padding: 0 16px;
+      }
+
+      .cm-media__content > * + * {
+        margin-top: 32px;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: 36px;
+        line-height: 1.1;
+        font-weight: 800;
+        color: #111827;
+      }
+
+      .cm-media__prose {
+        font-size: 18px;
+        line-height: 1.75;
+        color: #4b5563;
+      }
+
+      .cm-media__prose > * {
+        margin-top: 0;
+        margin-bottom: 20px;
+      }
+
+      .cm-media__prose > :last-child {
+        margin-bottom: 0;
+      }
+
+      h2 {
+        margin-top: 32px;
+        margin-bottom: 12px;
+        font-size: 24px;
+        line-height: 1.3;
+        font-weight: 700;
+        color: #111827;
+      }
+
+      ul {
+        padding-left: 28px;
+      }
+
+      li + li {
+        margin-top: 8px;
+      }
+
+      @media (min-width: 768px) {
+        h1 {
+          font-size: 48px;
+        }
+      }
+
+      @media (prefers-color-scheme: dark) {
+        :root {
+          color-scheme: dark;
+        }
+
+        html,
+        body,
+        .cm-media {
+          background: #111827;
+          color: #f3f4f6;
+        }
+
+        h1,
+        h2 {
+          color: #f9fafb;
+        }
+
+        .cm-media__prose {
+          color: #d1d5db;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="cm-media">
+      <div class="cm-media__player">
+        <div id="av-container" class="cm-media__player-anchor"></div>
+      </div>
+
+      <section class="cm-media__content">
+        <h1>ColorMagic for social media</h1>
+
+        <div class="cm-media__prose">
+          <p>
+            Standing out on social media requires more than just great content&mdash;it demands visual consistency.
+            Whether you are building an audience on Instagram, creating viral TikToks, or designing thumbnails for
+            YouTube, your color palette is your brand's silent ambassador.
+          </p>
+
+          <h2>Why Use a Color Palette Generator?</h2>
+          <p>
+            A cohesive feed instantly signals professionalism and helps viewers recognize your content before they even
+            read your username. ColorMagic takes the guesswork out of design by generating harmonious palettes based on
+            your specific keywords, mood, or aesthetic goals.
+          </p>
+
+          <h2>How to Optimize Your Profiles</h2>
+          <ul>
+            <li>
+              <strong>Instagram:</strong> Use your generated palette for highlight covers, text overlays, and consistent
+              photo filters to create a recognizable grid.
+            </li>
+            <li>
+              <strong>TikTok &amp; Shorts:</strong> Stick to 2-3 core brand colors for your captions and video borders,
+              ensuring viewers easily associate the vibrant aesthetic with your channel.
+            </li>
+            <li>
+              <strong>YouTube:</strong> Apply your colors to your channel banner, video thumbnails, and end screens to
+              maintain an engaging, unified visual experience.
+            </li>
+          </ul>
+
+          <p>
+            Ready to elevate your digital presence? Just enter a keyword representing your brand into our generator and
+            let ColorMagic find the perfect colors for your social media journey.
+          </p>
+        </div>
+      </section>
+
+      <div class="cm-media__senty">
+        <div id="senty-player"></div>
+      </div>
+    </main>
+
+    <script src="/scripts/media-ref.js"></script>
+    <script src="/scripts/media-runtime.js"></script>
+    <script src="/scripts/aniview-media-init.js"></script>
+    <script>
+      ;(function (d, w) {
+        var q = new URLSearchParams(w.location.search)
+        var base = 'https://player.senty.com.au/'
+        var v = q.get('v')
+        var ch = q.get('channel')
+        var build = /^[\w.-]+$/.test(v || '') ? v : ch === 'stable' ? 'stable' : 'beta'
+        var path = /^\d/.test(build) ? 'v/' + build : build
+        console.log('senty-player build: ' + build)
+        var s = d.createElement('script')
+        s.async = true
+        s.src = base + path + '/loader.js'
+        s.setAttribute('data-config', base + 'config/colormagic.app.json')
+        d.head.appendChild(s)
+      })(document, window)
+    </script>
+  </body>
+</html>

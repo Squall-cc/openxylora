@@ -1,0 +1,118 @@
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("/fonts/inter/InterVariable-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+2000-206F, U+20AC, U+2122, U+2190-2199, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+:root {
+  color-scheme: dark;
+  --ah: 150;
+  --as: 46%;
+  --al: 70%;
+  --ah2: 95;
+  --accent: hsl(var(--ah) var(--as) var(--al));
+  --accent-2: hsl(var(--ah2) var(--as) var(--al));
+  --accent-hi: hsl(var(--ah) var(--as) calc(var(--al) + 10%));
+  --on-accent: hsl(var(--ah) 45% 9%);
+  --accent-soft: hsl(var(--ah) var(--as) var(--al) / .13);
+  --accent-softer: hsl(var(--ah) var(--as) var(--al) / .07);
+  --accent-line: hsl(var(--ah) var(--as) var(--al) / .32);
+  --accent-glow: hsl(var(--ah) var(--as) var(--al) / .22);
+  --base: hsl(var(--ah) 22% 6%);
+  --surface: hsl(var(--ah) 20% 8% / .70);
+  --surface-solid: hsl(var(--ah) 18% 9%);
+  --surface-2: hsl(var(--ah) 18% 14% / .58);
+  --surface-3: hsl(var(--ah) 16% 20% / .52);
+  --hover: hsl(var(--ah) 30% 85% / .06);
+  --line: hsl(var(--ah) 25% 85% / .10);
+  --line-strong: hsl(var(--ah) 25% 85% / .18);
+  --text: hsl(var(--ah) 22% 94%);
+  --muted: hsl(var(--ah) 10% 70%);
+  --subtle: hsl(var(--ah) 8% 52%);
+  --scrim: hsl(var(--ah) 35% 3% / .50);
+  --scrim-edge: hsl(var(--ah) 35% 3% / .78);
+  --code-bg: hsl(var(--ah) 25% 5% / .86);
+  --code-head: hsl(var(--ah) 22% 9% / .9);
+  --code-text: hsl(var(--ah) 14% 87%);
+  --code-line: hsl(var(--ah) 25% 85% / .08);
+  --code-muted: hsl(var(--ah) 12% 78%);
+  --tok-key: hsl(calc(var(--ah) + 150) 70% 76%);
+  --tok-str: hsl(var(--ah) 60% 72%);
+  --tok-num: hsl(calc(var(--ah) + 210) 80% 76%);
+  --tok-fn: hsl(var(--ah2) 75% 74%);
+  --tok-punc: hsl(var(--ah) 10% 60%);
+  --danger: hsl(4 78% 66%);
+  --danger-soft: hsl(4 78% 66% / .14);
+  --warn: hsl(32 85% 70%);
+  --preview-bg: hsl(var(--ah) 18% 9%);
+  --shadow: 0 24px 70px hsl(var(--ah) 40% 2% / .45);
+  --shadow-sm: 0 8px 24px hsl(var(--ah) 40% 2% / .30);
+  --blur: blur(22px) saturate(1.2);
+  --font: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  --mono: ui-monospace, "JetBrains Mono", "Cascadia Code", "DejaVu Sans Mono", Menlo, Consolas, monospace;
+  --ease: cubic-bezier(.2, .8, .2, 1);
+  --wall: url("/images/themes/theme.webp");
+}
+
+html[data-tone="light"] {
+  color-scheme: light;
+  --accent: hsl(var(--ah) var(--as) min(var(--al), 40%));
+  --accent-hi: hsl(var(--ah) var(--as) min(var(--al), 32%));
+  --on-accent: hsl(var(--ah) 30% 98%);
+  --accent-soft: hsl(var(--ah) var(--as) 40% / .12);
+  --accent-softer: hsl(var(--ah) var(--as) 40% / .06);
+  --accent-line: hsl(var(--ah) var(--as) 40% / .30);
+  --accent-glow: hsl(var(--ah) var(--as) 50% / .18);
+  --base: hsl(var(--ah) 18% 94%);
+  --surface: hsl(var(--ah) 25% 98% / .74);
+  --surface-solid: hsl(var(--ah) 22% 97%);
+  --surface-2: hsl(var(--ah) 20% 93% / .72);
+  --surface-3: hsl(var(--ah) 18% 87% / .66);
+  --hover: hsl(var(--ah) 30% 15% / .05);
+  --line: hsl(var(--ah) 25% 15% / .10);
+  --line-strong: hsl(var(--ah) 25% 15% / .18);
+  --text: hsl(var(--ah) 30% 10%);
+  --muted: hsl(var(--ah) 10% 34%);
+  --subtle: hsl(var(--ah) 8% 48%);
+  --scrim: hsl(var(--ah) 25% 97% / .30);
+  --scrim-edge: hsl(var(--ah) 25% 97% / .62);
+  --code-bg: hsl(var(--ah) 20% 13% / .94);
+  --code-head: hsl(var(--ah) 18% 17% / .96);
+  --tok-str: hsl(var(--ah) 55% 70%);
+  --danger: hsl(4 70% 46%);
+  --danger-soft: hsl(4 70% 46% / .10);
+  --warn: hsl(28 80% 38%);
+  --preview-bg: hsl(var(--ah) 22% 98%);
+  --shadow: 0 24px 70px hsl(var(--ah) 30% 20% / .20);
+  --shadow-sm: 0 8px 24px hsl(var(--ah) 30% 20% / .12);
+}
+
+body.xy-themed {
+  position: relative;
+  isolation: isolate;
+  background: var(--base);
+  color: var(--text);
+  font-family: var(--font);
+}
+body.xy-themed::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  background: var(--wall) center / cover no-repeat, var(--base);
+  transform: scale(1.02);
+}
+body.xy-themed::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background:
+    radial-gradient(1200px 700px at 50% 110%, var(--accent-glow), transparent 60%),
+    linear-gradient(180deg, var(--scrim), var(--scrim-edge));
+  pointer-events: none;
+}
+html[data-tone="light"] img[src$="openai.svg"] { filter: invert(1) brightness(.25); }

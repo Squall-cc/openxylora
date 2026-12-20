@@ -1,0 +1,306 @@
+{
+  "ab": {
+    "kill": false,
+    "share": 100
+  },
+  "adsterraBackfill": {
+    "countries": {
+      "AU": 50,
+      "US": 50,
+      "other": 50
+    },
+    "host": "grop.net",
+    "keys": {
+      "160x300": "b1205f20605b1da59963cccb5004cd05",
+      "160x600": "99f6a8f21df2435996e79c36569b0025",
+      "300x250": "37c15312a4f84abad6d19a811781c2cc",
+      "320x50": "fe65e6d99a222012a127c31d5c618ae2",
+      "468x60": "96a7a7e6fbc8cbe9851c4447960f0286",
+      "728x90": "74eca4850024b01ee837dce1b685b00e"
+    },
+    "on": false,
+    "share": 50
+  },
+  "analytics": {
+    "pubxai": {
+      "_note": "pubX analytics adapter (pubX integration guide 2a); set pubxId from the pubX account manager to turn it on",
+      "pubxId": "",
+      "samplingRate": 1
+    }
+  },
+  "auction": {
+    "adUnitPath": "/senty/colormagic.app",
+    "bannerTimeoutMs": 3000,
+    "bidCacheTest": {
+      "countries": {
+        "AU": {
+          "share": 50
+        },
+        "CA": {
+          "share": 50
+        },
+        "GB": {
+          "share": 50
+        },
+        "US": {
+          "share": 50
+        }
+      },
+      "on": false
+    },
+    "floorTest": {
+      "explore": 10,
+      "holdout": 50,
+      "maxBanner": 1,
+      "maxVideo": 3,
+      "min": 0.01
+    },
+    "floors": {
+      "banner": 0.01,
+      "bidders": {
+        "pubxai": {
+          "banner": 0.01,
+          "video": 0.01
+        },
+        "robustApps": {
+          "banner": 0.01,
+          "video": 0.01
+        }
+      },
+      "countries": {
+        "AU": {
+          "banner": 0.01,
+          "video": 0.01
+        },
+        "US": {
+          "banner": 0.01,
+          "video": 0.01
+        }
+      },
+      "video": 0.01
+    },
+    "maxVideoAttempts": 3,
+    "payout": {
+      "pubxai": 1,
+      "robustApps": 1
+    },
+    "preferVideoTest": {
+      "countries": {
+        "AU": {
+          "share": 50,
+          "videoRate": 1
+        },
+        "CA": {
+          "share": 50,
+          "videoRate": 1
+        },
+        "GB": {
+          "share": 50,
+          "videoRate": 1
+        },
+        "US": {
+          "share": 50,
+          "videoRate": 1
+        }
+      },
+      "on": false
+    },
+    "s2sTest": {
+      "accountId": "senty",
+      "bidderParams": {
+        "pubxai": {
+          "placement": "1220_PUBX_SENTY"
+        },
+        "robustApps": {
+          "env": "robustApps",
+          "pid": "b2aac432f451c86933db8e183ef3ca1d"
+        }
+      },
+      "bidderShare": {
+        "robustApps": 5
+      },
+      "bidderTimeoutMs": {
+        "robustApps": 1700
+      },
+      "bidders": [
+        "robustApps"
+      ],
+      "endpoint": "https://edge.colormagic.app/openrtb2/auction",
+      "on": true,
+      "share": 5,
+      "syncEndpoint": "https://edge.colormagic.app/cookie_sync",
+      "timeoutMs": 500
+    },
+    "timeoutMs": 3000,
+    "videoStartTimeoutMs": 10000,
+    "videoTimeoutMs": 3000
+  },
+  "banner": {
+    "sizes": [
+      [
+        300,
+        250
+      ],
+      [
+        250,
+        250
+      ],
+      [
+        200,
+        200
+      ],
+      [
+        320,
+        100
+      ],
+      [
+        120,
+        240
+      ],
+      [
+        468,
+        60
+      ],
+      [
+        180,
+        150
+      ],
+      [
+        320,
+        50
+      ],
+      [
+        125,
+        125
+      ],
+      [
+        300,
+        50
+      ],
+      [
+        234,
+        60
+      ]
+    ]
+  },
+  "bidders": {
+    "banner": [
+      {
+        "bidder": "robustApps",
+        "params": {
+          "bidfloor": 0.01,
+          "pid": "8c529f42-8265-4f46-a2c7-49f0c067ae44"
+        }
+      },
+      {
+        "bidder": "pubxai",
+        "params": {
+          "bidfloor": 0.01,
+          "tagId": "t2vp5ep9"
+        }
+      }
+    ],
+    "video": [
+      {
+        "bidder": "robustApps",
+        "params": {
+          "pid": "8c529f42-8265-4f46-a2c7-49f0c067ae44"
+        }
+      },
+      {
+        "bidder": "pubxai",
+        "params": {
+          "tagId": "onmssfnv"
+        }
+      }
+    ]
+  },
+  "content": {
+    "cat": [
+      "IAB19"
+    ],
+    "id": "senty-sites-loop-v1",
+    "keywords": "games,music,design,fonts,web apps",
+    "len": 12,
+    "loop": true,
+    "poster": "https://player.senty.com.au/content/senty-sites-loop-v1-poster.jpg",
+    "title": "Senty sites: ColorMagic, Song Quiz, Dinosaur Game, Spotify Stats, Font Generator",
+    "url": "https://player.senty.com.au/content/senty-sites-loop-v1.mp4"
+  },
+  "events": {
+    "batchSize": 20,
+    "flushMs": 2000,
+    "url": "https://edge.senty.com.au/ev"
+  },
+  "floating": {
+    "_note": "bottom-left clears colormagic's bottom-right tool pill; y 116 clears the 100 px bottom anchor ad (docs/FLOATING.md)",
+    "afterClose": "next_cycle",
+    "closeDelaySec": 0,
+    "enabled": true,
+    "fillSmall": true,
+    "floatOnlyWhenPlaying": true,
+    "maxCoverage": 0.25,
+    "minSize": [
+      300,
+      250
+    ],
+    "mobileOffsets": {
+      "x": 8,
+      "y": 116
+    },
+    "mobilePosition": "bottom-left",
+    "mobileWidth": 0.6,
+    "offsets": {
+      "x": 16,
+      "y": 116
+    },
+    "onWin": true,
+    "position": "bottom-left",
+    "showClose": true,
+    "threshold": 0.5,
+    "widthPx": 400
+  },
+  "loop": {
+    "displayHoldSec": 5,
+    "inViewOnly": false,
+    "maxCycles": 0,
+    "noFillBackoffMax": 60,
+    "noFillPauseSec": 10,
+    "noFillRetrySec": 0,
+    "noFillWindowSec": 30,
+    "pauseWhenHidden": true,
+    "videoContentSec": 30
+  },
+  "ortb2": {
+    "bcat": [
+      "IAB25",
+      "IAB26",
+      "IAB1-8"
+    ]
+  },
+  "refresh": {
+    "afterSec": 30,
+    "inViewOnly": true,
+    "max": 2
+  },
+  "repeatCap": {
+    "perHour": 6,
+    "share": 0
+  },
+  "settingsVersion": 2,
+  "site": "colormagic.app",
+  "slot": {
+    "lazy": false,
+    "lazyMarginPx": 1500,
+    "maxWidth": 640,
+    "minHeight": 250,
+    "selector": "#senty-player"
+  },
+  "userIds": {
+    "amx": true,
+    "criteo": true,
+    "id5Partner": null,
+    "sharedId": true,
+    "thirtyThreeAcrossPid": null
+  }
+}

@@ -1,0 +1,40 @@
+.online.online-badge {
+  position: fixed;
+  top: 16px;
+  left: 16px;
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border: 1px solid rgba(143, 212, 176, .22);
+  border-radius: 999px;
+  background: rgba(10, 24, 17, .18);
+  color: #c9ded1;
+  box-shadow: 0 3px 14px #0002;
+  backdrop-filter: blur(8px);
+  font: 500 12px/1.2 "Segoe UI", Arial, sans-serif;
+  letter-spacing: .01em;
+  text-transform: none;
+  transform: none;
+}
+.online.online-badge:has(#online-count:empty) {
+  visibility: hidden;
+}
+.online.online-badge::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #8fd4b0;
+  flex: none;
+}
+.online.online-badge > span {
+  font: inherit !important;
+  color: inherit;
+}
+.online.online-badge > #online-count {
+  color: #a7e7bd;
+  font-weight: 700 !important;
+  font-variant-numeric: tabular-nums;
+}
