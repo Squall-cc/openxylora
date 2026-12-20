@@ -1,19 +1,23 @@
 (function () {
   window.XyloraFileExport = function (origin) {
-    const entry = new URL('/index.html?embed=1', origin);
-    if (!['https:', 'http:'].includes(entry.protocol)) {
-      throw new Error('Download this file from the live site.');
+    const entry = new URL("/index.html?embed=1", origin);
+    if (!["https:", "http:"].includes(entry.protocol)) {
+      throw new Error("Download this file from the live site.");
     }
-    entry.searchParams.set('v', 'file-2');
+    entry.searchParams.set("v", "file-2");
     const liveEntry = entry.href;
-    entry.hash = 'xylora-file=' + encodeURIComponent(JSON.stringify({
-      version: 1,
-      id: crypto.randomUUID(),
-      preferences: {
-        customBg: localStorage.getItem('customBg'),
-        bgThemeVersion: localStorage.getItem('bgThemeVersion')
-      }
-    }));
+    entry.hash =
+      "xylora-file=" +
+      encodeURIComponent(
+        JSON.stringify({
+          version: 1,
+          id: crypto.randomUUID(),
+          preferences: {
+            customBg: localStorage.getItem("customBg"),
+            bgThemeVersion: localStorage.getItem("bgThemeVersion"),
+          },
+        }),
+      );
     return `<!doctype html>
 <html lang="en">
 <head>

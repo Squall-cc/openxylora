@@ -3,6 +3,7 @@
   src: url("/fonts/rot16.ttf") format("truetype");
   font-display: block;
 }
-.rot16-label, .rot16-placeholder::placeholder {
+.rot16-label,
+.rot16-placeholder::placeholder {
   font-family: XyloraRot16, sans-serif;
 }

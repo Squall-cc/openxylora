@@ -4,7 +4,10 @@
   font-weight: 100 900;
   font-display: swap;
   src: url("/fonts/inter/InterVariable-latin.woff2") format("woff2");
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+2000-206F, U+20AC, U+2122, U+2190-2199, U+2212, U+2215, U+FEFF, U+FFFD;
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+    U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+2000-206F, U+20AC,
+    U+2122, U+2190-2199, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
 :root {
@@ -17,27 +20,27 @@
   --accent-2: hsl(var(--ah2) var(--as) var(--al));
   --accent-hi: hsl(var(--ah) var(--as) calc(var(--al) + 10%));
   --on-accent: hsl(var(--ah) 45% 9%);
-  --accent-soft: hsl(var(--ah) var(--as) var(--al) / .13);
-  --accent-softer: hsl(var(--ah) var(--as) var(--al) / .07);
-  --accent-line: hsl(var(--ah) var(--as) var(--al) / .32);
-  --accent-glow: hsl(var(--ah) var(--as) var(--al) / .22);
+  --accent-soft: hsl(var(--ah) var(--as) var(--al) / 0.13);
+  --accent-softer: hsl(var(--ah) var(--as) var(--al) / 0.07);
+  --accent-line: hsl(var(--ah) var(--as) var(--al) / 0.32);
+  --accent-glow: hsl(var(--ah) var(--as) var(--al) / 0.22);
   --base: hsl(var(--ah) 22% 6%);
-  --surface: hsl(var(--ah) 20% 8% / .70);
+  --surface: hsl(var(--ah) 20% 8% / 0.7);
   --surface-solid: hsl(var(--ah) 18% 9%);
-  --surface-2: hsl(var(--ah) 18% 14% / .58);
-  --surface-3: hsl(var(--ah) 16% 20% / .52);
-  --hover: hsl(var(--ah) 30% 85% / .06);
-  --line: hsl(var(--ah) 25% 85% / .10);
-  --line-strong: hsl(var(--ah) 25% 85% / .18);
+  --surface-2: hsl(var(--ah) 18% 14% / 0.58);
+  --surface-3: hsl(var(--ah) 16% 20% / 0.52);
+  --hover: hsl(var(--ah) 30% 85% / 0.06);
+  --line: hsl(var(--ah) 25% 85% / 0.1);
+  --line-strong: hsl(var(--ah) 25% 85% / 0.18);
   --text: hsl(var(--ah) 22% 94%);
   --muted: hsl(var(--ah) 10% 70%);
   --subtle: hsl(var(--ah) 8% 52%);
-  --scrim: hsl(var(--ah) 35% 3% / .50);
-  --scrim-edge: hsl(var(--ah) 35% 3% / .78);
-  --code-bg: hsl(var(--ah) 25% 5% / .86);
-  --code-head: hsl(var(--ah) 22% 9% / .9);
+  --scrim: hsl(var(--ah) 35% 3% / 0.5);
+  --scrim-edge: hsl(var(--ah) 35% 3% / 0.78);
+  --code-bg: hsl(var(--ah) 25% 5% / 0.86);
+  --code-head: hsl(var(--ah) 22% 9% / 0.9);
   --code-text: hsl(var(--ah) 14% 87%);
-  --code-line: hsl(var(--ah) 25% 85% / .08);
+  --code-line: hsl(var(--ah) 25% 85% / 0.08);
   --code-muted: hsl(var(--ah) 12% 78%);
   --tok-key: hsl(calc(var(--ah) + 150) 70% 76%);
   --tok-str: hsl(var(--ah) 60% 72%);
@@ -45,15 +48,19 @@
   --tok-fn: hsl(var(--ah2) 75% 74%);
   --tok-punc: hsl(var(--ah) 10% 60%);
   --danger: hsl(4 78% 66%);
-  --danger-soft: hsl(4 78% 66% / .14);
+  --danger-soft: hsl(4 78% 66% / 0.14);
   --warn: hsl(32 85% 70%);
   --preview-bg: hsl(var(--ah) 18% 9%);
-  --shadow: 0 24px 70px hsl(var(--ah) 40% 2% / .45);
-  --shadow-sm: 0 8px 24px hsl(var(--ah) 40% 2% / .30);
+  --shadow: 0 24px 70px hsl(var(--ah) 40% 2% / 0.45);
+  --shadow-sm: 0 8px 24px hsl(var(--ah) 40% 2% / 0.3);
   --blur: blur(22px) saturate(1.2);
-  --font: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
-  --mono: ui-monospace, "JetBrains Mono", "Cascadia Code", "DejaVu Sans Mono", Menlo, Consolas, monospace;
-  --ease: cubic-bezier(.2, .8, .2, 1);
+  --font:
+    Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Arial,
+    sans-serif;
+  --mono:
+    ui-monospace, "JetBrains Mono", "Cascadia Code", "DejaVu Sans Mono", Menlo,
+    Consolas, monospace;
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
   --wall: url("/images/themes/theme.webp");
 }
 
@@ -62,32 +69,32 @@ html[data-tone="light"] {
   --accent: hsl(var(--ah) var(--as) min(var(--al), 40%));
   --accent-hi: hsl(var(--ah) var(--as) min(var(--al), 32%));
   --on-accent: hsl(var(--ah) 30% 98%);
-  --accent-soft: hsl(var(--ah) var(--as) 40% / .12);
-  --accent-softer: hsl(var(--ah) var(--as) 40% / .06);
-  --accent-line: hsl(var(--ah) var(--as) 40% / .30);
-  --accent-glow: hsl(var(--ah) var(--as) 50% / .18);
+  --accent-soft: hsl(var(--ah) var(--as) 40% / 0.12);
+  --accent-softer: hsl(var(--ah) var(--as) 40% / 0.06);
+  --accent-line: hsl(var(--ah) var(--as) 40% / 0.3);
+  --accent-glow: hsl(var(--ah) var(--as) 50% / 0.18);
   --base: hsl(var(--ah) 18% 94%);
-  --surface: hsl(var(--ah) 25% 98% / .74);
+  --surface: hsl(var(--ah) 25% 98% / 0.74);
   --surface-solid: hsl(var(--ah) 22% 97%);
-  --surface-2: hsl(var(--ah) 20% 93% / .72);
-  --surface-3: hsl(var(--ah) 18% 87% / .66);
-  --hover: hsl(var(--ah) 30% 15% / .05);
-  --line: hsl(var(--ah) 25% 15% / .10);
-  --line-strong: hsl(var(--ah) 25% 15% / .18);
+  --surface-2: hsl(var(--ah) 20% 93% / 0.72);
+  --surface-3: hsl(var(--ah) 18% 87% / 0.66);
+  --hover: hsl(var(--ah) 30% 15% / 0.05);
+  --line: hsl(var(--ah) 25% 15% / 0.1);
+  --line-strong: hsl(var(--ah) 25% 15% / 0.18);
   --text: hsl(var(--ah) 30% 10%);
   --muted: hsl(var(--ah) 10% 34%);
   --subtle: hsl(var(--ah) 8% 48%);
-  --scrim: hsl(var(--ah) 25% 97% / .30);
-  --scrim-edge: hsl(var(--ah) 25% 97% / .62);
-  --code-bg: hsl(var(--ah) 20% 13% / .94);
-  --code-head: hsl(var(--ah) 18% 17% / .96);
+  --scrim: hsl(var(--ah) 25% 97% / 0.3);
+  --scrim-edge: hsl(var(--ah) 25% 97% / 0.62);
+  --code-bg: hsl(var(--ah) 20% 13% / 0.94);
+  --code-head: hsl(var(--ah) 18% 17% / 0.96);
   --tok-str: hsl(var(--ah) 55% 70%);
   --danger: hsl(4 70% 46%);
-  --danger-soft: hsl(4 70% 46% / .10);
+  --danger-soft: hsl(4 70% 46% / 0.1);
   --warn: hsl(28 80% 38%);
   --preview-bg: hsl(var(--ah) 22% 98%);
-  --shadow: 0 24px 70px hsl(var(--ah) 30% 20% / .20);
-  --shadow-sm: 0 8px 24px hsl(var(--ah) 30% 20% / .12);
+  --shadow: 0 24px 70px hsl(var(--ah) 30% 20% / 0.2);
+  --shadow-sm: 0 8px 24px hsl(var(--ah) 30% 20% / 0.12);
 }
 
 body.xy-themed {
@@ -102,7 +109,9 @@ body.xy-themed::before {
   position: fixed;
   inset: 0;
   z-index: -2;
-  background: var(--wall) center / cover no-repeat, var(--base);
+  background:
+    var(--wall) center / cover no-repeat,
+    var(--base);
   transform: scale(1.02);
 }
 body.xy-themed::after {
@@ -111,8 +120,14 @@ body.xy-themed::after {
   inset: 0;
   z-index: -1;
   background:
-    radial-gradient(1200px 700px at 50% 110%, var(--accent-glow), transparent 60%),
+    radial-gradient(
+      1200px 700px at 50% 110%,
+      var(--accent-glow),
+      transparent 60%
+    ),
     linear-gradient(180deg, var(--scrim), var(--scrim-edge));
   pointer-events: none;
 }
-html[data-tone="light"] img[src$="openai.svg"] { filter: invert(1) brightness(.25); }
+html[data-tone="light"] img[src$="openai.svg"] {
+  filter: invert(1) brightness(0.25);
+}

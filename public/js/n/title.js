@@ -1,1 +1,7 @@
-document.addEventListener("DOMContentLoaded",()=>{document.title="Xylora";},{once:true});
+document.addEventListener(
+  "DOMContentLoaded",
+  () => {
+    document.title = "Xylora";
+  },
+  { once: true },
+);
